@@ -13,7 +13,7 @@ def validar_cpf(cpf):
     else:
         digito_verificador_1 = 11 - resto            
 
-    # Verificando o primro dígito verificador:
+    # Verificando o primeiro dígito verificador:
     if int(cpf[9]) != digito_verificador_1:
         return False
     
@@ -25,7 +25,7 @@ def validar_cpf(cpf):
     else:
         digito_verificador_2 = 11 - resto            
 
-    # Verificando o primro dígito verificador:
+    # Verificando o primeiro dígito verificador:
     if int(cpf[10]) != digito_verificador_2:
         return False
     
